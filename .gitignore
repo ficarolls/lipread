@@ -1,0 +1,17 @@
+.venv/
+.work/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+models/
+*.lips*.txt
+.env
+# Local experiments, render caches and recordings
+/verify/
+/LipRead-Full.cmd
+/film/
+/reel/*
+!/reel/LipRead-Speech-Pulse.mp4
+!/reel/preview.jpg
+/*.mp4
+!/demo.mp4
